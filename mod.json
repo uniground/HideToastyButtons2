@@ -1,0 +1,28 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "*",
+		"android": "*",
+		"mac": "*",
+		"ios": "*"
+	},
+	"id": "custom.hide-toasty-buttons",
+	"name": "Hide Toasty Buttons",
+	"version": "v1.0.0",
+	"developer": "Custom",
+	"description": "Hides the ToastyReplay buttons on the main menu and pause menu.",
+	"settings": {
+		"hide-main-menu": {
+			"name": "Hide on main menu",
+			"description": "Takes effect the next time the main menu opens.",
+			"type": "bool",
+			"default": true
+		},
+		"hide-pause-menu": {
+			"name": "Hide on pause menu",
+			"description": "Takes effect the next time you pause.",
+			"type": "bool",
+			"default": true
+		}
+	}
+}
